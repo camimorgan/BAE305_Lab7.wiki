@@ -26,4 +26,6 @@ Task:
 
 # Discussion
 
+the minimum value for the car with the entire setup (battery pack included) was 70.
+
 # Conclusion
