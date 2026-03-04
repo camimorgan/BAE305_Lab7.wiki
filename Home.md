@@ -265,3 +265,6 @@ void parseData() {      // split the data into its parts
 
 }
 ```
+
+
+here is our code. we did not have enough time to run the code to run with the Bluetooth function.
