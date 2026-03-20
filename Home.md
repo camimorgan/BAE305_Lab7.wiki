@@ -32,9 +32,18 @@ Using the same set up and code from the previous lab, we made sure our robot cou
 
 Task: Develop App for Robot
 
+<img width="665" height="765" alt="image" src="https://github.com/user-attachments/assets/2c1dd91c-8fce-413a-a001-0ede8488deaa" />
 
+<img width="325" height="920" alt="image" src="https://github.com/user-attachments/assets/b4139047-83f7-4cbb-8789-e6409bc32938" />
+
+After setting up buttons 
 
 Task: Control Robot Wirelessly Using Bluetooth
+
+<img width="784" height="891" alt="image" src="https://github.com/user-attachments/assets/2f068976-c2b8-48bc-9443-fe352919f0cc" />
+
+
+<img width="538" height="829" alt="image" src="https://github.com/user-attachments/assets/7abf0ba3-d286-47dd-b06f-a9534f10239e" />
 
 # Discussion
 
