@@ -301,4 +301,4 @@ Now that we have attached the wheels and battery pack, we retested the minimum s
 
 # Conclusion
 
-The main takeaways from this lab 
+The main takeaways from this lab are that we learned how to create an app using MIT App Inventor, create an interface and block code that allows the app to work with our Arduino and control our robot, and use the app inventor with Bluetooth to control our robot. At first, we were very confused about how the block code was supposed to control our robot, but now we see how it works with our Arduino IDE code and how each button or movement of the slider acts as the typed user inputs into the Arduino IDE code. 
