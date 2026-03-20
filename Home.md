@@ -41,6 +41,7 @@ _Figure : App Interface_
 
 <img width="507" height="858" alt="image" src="https://github.com/user-attachments/assets/3867818d-2438-4b81-b2bd-d848bfcec062" />
 
+_Figure : Block Code to Control Robot_
 
 On the interface we added buttons to start running the code, directions that the robot can move, and one that will stop the robot. We also added a slider that controls the speed with which the robot can move. For our block code we first connected our blocks to the rest of our system, allowing them to control the serial communications. Then we used "when do" blocks, similar to "if then" statements in a regular code, to control what happens when you move the slider and press each button. One thing that is important to note is that in our code in Arduino IDE when it asks for the user to input the letter for direction and number for speed, there is a space between the letter and number. Therefore, this is why you see the blank space
 " " within the "when do" blocks. After setting all of this up, we were able to test our app on an Android phone and were able to control the robot successfully. 
@@ -52,6 +53,10 @@ Task: Control Robot Wirelessly Using Bluetooth
 
 <img width="538" height="829" alt="image" src="https://github.com/user-attachments/assets/7abf0ba3-d286-47dd-b06f-a9534f10239e" />
 
+_Figure : Block Code to Control Robot with Bluetooth_
+
+
+**Code 1**
 
 ```
 //the right motor will be controlled by the motor A pins on the motor driver
@@ -290,7 +295,10 @@ Now that we have added the Bluetooth element to our robot, we created a differen
 
 # Discussion
 
-the minimum value for the car with the entire setup (battery pack included) was 70.
+Discussion Question: In a previous lab, we found out the minimum speed that will move the motors. What is the minimum speed that will move the complete car?
+
+Now that we have attached the wheels and battery pack, we retested the minimum speed that will make our robot move. After plugging in values, we found that the lowest number input for speed in our code that made the car move was 70. This makes sense because in our previous lab, the minimum speed to get just the motors to move was 40, and now that we had added the wheels and the weight of the board and battery pack, it would make sense that it would take a higher number to see any movement. 
 
 # Conclusion
 
+The main takeaways from this lab 
