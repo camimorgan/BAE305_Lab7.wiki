@@ -36,7 +36,8 @@ Task: Develop App for Robot
 
 <img width="325" height="920" alt="image" src="https://github.com/user-attachments/assets/b4139047-83f7-4cbb-8789-e6409bc32938" />
 
-After setting up buttons 
+On the interface we added buttons to start running the code, directions that the robot can move, and one that will stop the robot. We also added a slider that controls the speed with which the robot can move. For our block code we first connected our blocks to the rest of our system, allowing them to control the serial communications. Then we used "when do" blocks, similar to "if then" statements in a regular code, to control what happens when you move the slider and press each button. One thing that is important to note is that in our code in Arduino IDE when it asks for the user to input the letter for direction and number for speed, there is a space between the letter and number. Therefore, this is why you see the blank space
+" " in the "when do" blocks. 
 
 Task: Control Robot Wirelessly Using Bluetooth
 
@@ -44,14 +45,6 @@ Task: Control Robot Wirelessly Using Bluetooth
 
 
 <img width="538" height="829" alt="image" src="https://github.com/user-attachments/assets/7abf0ba3-d286-47dd-b06f-a9534f10239e" />
-
-# Discussion
-
-the minimum value for the car with the entire setup (battery pack included) was 70.
-
-# Conclusion
-
-
 
 
 ```
@@ -286,6 +279,12 @@ void parseData() {      // split the data into its parts
 
 }
 ```
+
+# Discussion
+
+the minimum value for the car with the entire setup (battery pack included) was 70.
+
+# Conclusion
 
 
 here is our code. we did not have enough time to run the code to run with the Bluetooth function.
