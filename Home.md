@@ -280,11 +280,11 @@ void parseData() {      // split the data into its parts
 }
 ```
 
+Now that we have added the Bluetooth element to our robot, we created a different block code as seen above. For this block code we added a list picker to control the Bluetooth. We also altered our code from the previous lab to use Bluetooth as well. We tried to run this code with the Bluetooth function in lab, but something wasn't working right, and we ran out of time before we could figure out how to fix it. 
+
 # Discussion
 
 the minimum value for the car with the entire setup (battery pack included) was 70.
 
 # Conclusion
 
-
-here is our code. we did not have enough time to run the code to run with the Bluetooth function.
