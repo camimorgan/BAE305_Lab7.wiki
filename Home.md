@@ -28,16 +28,22 @@ Tests:
 
 Task: Assemble and Test Robot
 
-Using the same set up and code from the previous lab, we made sure our robot could still follow all the commands correctly, and it did. It moved forward, backward, right, and left based on what direction we told it to move, and it moved with various speeds that we input as well. 
+Using the same set up and code from the previous lab (Code 2 from https://github.com/camimorgan/BAE305_Lab6/wiki), we made sure our robot could still follow all the commands correctly, and it did. It moved forward, backward, right, and left based on what direction we told it to move, and it moved with various speeds that we input as well. 
 
 Task: Develop App for Robot
 
 <img width="665" height="765" alt="image" src="https://github.com/user-attachments/assets/2c1dd91c-8fce-413a-a001-0ede8488deaa" />
 
-<img width="325" height="920" alt="image" src="https://github.com/user-attachments/assets/b4139047-83f7-4cbb-8789-e6409bc32938" />
+_Figure : App Interface_
+
+<img width="633" height="853" alt="image" src="https://github.com/user-attachments/assets/ebc9fa93-23fd-4d2c-af64-31a9978545ec" />
+
+
+<img width="507" height="858" alt="image" src="https://github.com/user-attachments/assets/3867818d-2438-4b81-b2bd-d848bfcec062" />
+
 
 On the interface we added buttons to start running the code, directions that the robot can move, and one that will stop the robot. We also added a slider that controls the speed with which the robot can move. For our block code we first connected our blocks to the rest of our system, allowing them to control the serial communications. Then we used "when do" blocks, similar to "if then" statements in a regular code, to control what happens when you move the slider and press each button. One thing that is important to note is that in our code in Arduino IDE when it asks for the user to input the letter for direction and number for speed, there is a space between the letter and number. Therefore, this is why you see the blank space
-" " in the "when do" blocks. 
+" " within the "when do" blocks. After setting all of this up, we were able to test our app on an Android phone and were able to control the robot successfully. 
 
 Task: Control Robot Wirelessly Using Bluetooth
 
