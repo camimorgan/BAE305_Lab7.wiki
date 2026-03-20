@@ -14,7 +14,11 @@ Submitted March 16, 2026
 
 # Methods
 
-Task: 
+Task: Assemble and Test Robot
+
+Task: Develop App for Robot
+
+Task: Control Robot Wirelessly Using Bluetooth
 
 Assembly: 
 
@@ -22,7 +26,15 @@ Tests:
 
 # Results
 
-Task: 
+Task: Assemble and Test Robot
+
+Using the same set up and code from the previous lab, we made sure our robot could still follow all the commands correctly, and it did. It moved forward, backward, right, and left based on what direction we told it to move, and it moved with various speeds that we input as well. 
+
+Task: Develop App for Robot
+
+
+
+Task: Control Robot Wirelessly Using Bluetooth
 
 # Discussion
 
