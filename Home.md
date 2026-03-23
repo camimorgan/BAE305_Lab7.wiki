@@ -8,41 +8,47 @@ Submitted March 16, 2026
 
 # Introduction
 
-The purpose of this lab was to learn about making a program, or an "app" for mobile devices. More specifically, we were tasked with creating an app to serve as a remote control for our SparkFun Robot car, which we made during a previous lab. 
+The purpose of this lab was to learn about making a program, or an "app" for mobile devices. More specifically, we were tasked with creating an app to serve as a remote control for our SparkFun Robot car. This lab enabled us to learn about developing a program that will control the robot via serial communications. This app method allows the same functions for the robot to be performed, however it is much easier for the user to understand and control.
+
+
+
+
 
 # Materials
 
-• A Computer running Arduino IDE, and Chrome Browser.
+• A Computer running Arduino IDE
 
-• A smartphone running an Android OS with the MIT AI2 Companion app installed.
+• Chrome Browser
+
+• A smartphone running an Android OS with the MIT AI2 Companion app installed
 
 • SparkFun Inventor’s kit
 
-  o RedBoard
+• A RedBoard
 
-  o Ultrasonic sensor
+• Ultrasonic sensor
 
-  o Two motors
+• Two motors
 
-  o Motor Driver
+• Motor Driver
 
-  o Battery pack
+• Battery pack
 
-• A cable/adaptor to connect the smartphone to the RedBoard.
+• A cable/adaptor to connect the smartphone to the RedBoard
 
-• An HC-05 Bluetooth UART Module
+• An HC-05 Bluetooth UART Module (optional)
 
 # Methods
 
 Task: Assemble and Test Robot
 
-Assembly: 
+Assembly: Once we tested each speed and function (right, left, forward, backward, stop), we determined no change to our previous code was necessary. We then attached the wheels to both motors and determined the appropriate orientation for the motors to be glued to the bottom of the robot. To glue them together, we cut the sticky Velcro strips provided in the SparkFun kit and stuck the motors to the bottom of the setup. Next, we clipped a binder clip to the bottom of the robot to reduce dragging of the bottom of the circuit board. We also glued the battery pack to the bottom of the robot, making sure the battery would not hit the ground when the robot was running.
 
-Tests: 
+Tests: Prior to assembling the robot car, we used the code from last week (see the Results section for additional details) to make sure our robot car still performed each desired function correctly.
 
 Task: Develop App for Robot
 
-Assembly: 
+Assembly: After logging into the App Inventor web-based tool, we created a new project and began to build our app. We made sure to initialize the serial communications and display any communication received from the Arduino. We referred to the provided App Inventor block sequence from the lab manual (Lab 7 Figure 1) as we created our app.
 
 Tests: 
 
