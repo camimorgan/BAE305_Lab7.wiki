@@ -44,15 +44,15 @@ Tests: Prior to assembling the robot car, we used the code from last week (see t
 
 Task: Develop App for Robot
 
-Assembly: After logging into the App Inventor web-based tool, we created a new project and began to build our app. We made sure to initialize the serial communications and display any communication received from the Arduino. We referred to the provided App Inventor block sequence from the lab manual (Lab 7 Figure 1) as we created our app.
+Assembly: After logging into the App Inventor web-based tool, we created a new project and began to build our app. We made sure to initialize the serial communications and display any communication received from the Arduino. We referred to the provided App Inventor block sequence from the lab manual (Lab 7 Figure 1) as we created our app. In Figure 2, our programming blocks can be seen from the app for this Task. We had the background color change at different stages of the initialization process. In addition, we included a dial to allow the user to choose a speed between 70 (our found minimum value) and 255. We also created individual buttons corresponding with each function of the car: forward, backward, right, left, and stop.
 
-Tests: We tested our app with Dr. Jarro to make sure it correctly performed the desired functions of the robot car. We were able to successfully move a dial to change the car's speed and press a button corresponding with each function of the car: forward, backward, right, left, and stop.
+Tests: We tested our app with Dr. Jarro to make sure it correctly performed the desired functions of the robot car. We were able to successfully move the dial to change the car's speed and press a button corresponding with forward, backward, right, left, and stop.
 
 Task: Control Robot Wirelessly Using Bluetooth
 
-Assembly: We added the Bluetooth component to our previous circuit, referring to the schematic in the lab manual (Lab 7 Figure 2). We included a 1kΩ-2kΩ voltage divider.
+Assembly: We added the Bluetooth component to our previous circuit, referring to the schematic in the lab manual (Lab 7 Figure 2). We included a 1kΩ-2kΩ voltage divider. We included the lines of code provided in the lab manual (Lab 7 Figure 3, Figure 4, and Figure 5). We also modified the brackets for the if statement "if(SerialAvailable()>0)" so that our direction conditionals still run even if there is no serial communications. After saving our previous app, we then created a new copy to edit to then add the object BluetoothClient, allowing us to send data via Bluetooth. We next added a List picker to select the desired device to connect via Bluetooth. We then added the lines of code provided in the lab manual (Lab 7 Figure 6), and referred to the figure at the end of the lab manual (Lab 7 Figure 7) to add to our App Blocks section to enable Bluetooth control. 
 
-Tests: We included the lines of code provided in the lab manual (Lab 7 Figure 3, Figure 4, and Figure 5). We also modified the brackets for the if statement "if(SerialAvailable()>0)" so that our direction conditionals still run even if there is no serial communications. After saving our previous app, we then created a new copy to edit to then add the object BluetoothClient, allowing us to send data via Bluetooth. We next added a List picker to select the desired device to connect via Bluetooth. We then added the lines of code provided in the lab manual (Lab 7 Figure 6), and referred to the figure at the end of the lab manual (Lab 7 Figure 7) to add to our App Blocks section to enable Bluetooth control. We then needed to confirm with Dr. Jarro that the Bluetooth enabling aspect of our code functioned properly, but this was something we were unable to do in the allotted lab period time.
+Tests: We then needed to confirm with Dr. Jarro that the Bluetooth enabling aspect of our code functioned properly, but this was something we were unable to do in the allotted lab period time.
 
 # Results
 
