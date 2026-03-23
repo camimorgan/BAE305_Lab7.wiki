@@ -36,7 +36,7 @@ The purpose of this lab was to learn about making a program, or an "app" for mob
 
 • A cable/adaptor to connect the smartphone to the RedBoard
 
-• An HC-05 Bluetooth UART Module (optional)
+• An HC-05 Bluetooth UART Module
 
 # Methods
 
@@ -50,7 +50,7 @@ Task: Develop App for Robot
 
 Assembly: After logging into the App Inventor web-based tool, we created a new project and began to build our app. We made sure to initialize the serial communications and display any communication received from the Arduino. We referred to the provided App Inventor block sequence from the lab manual (Lab 7 Figure 1) as we created our app.
 
-Tests: 
+Tests: We tested our app with Dr. Jarro to make sure the app correctly carried out the desired functions of the robot car. We were able to successfully move a dial to change the car's speed, and press a button corresponding with the function of the car: right, left, forward, backward, and stop.
 
 Task: Control Robot Wirelessly Using Bluetooth
 
