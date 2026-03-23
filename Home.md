@@ -8,11 +8,7 @@ Submitted March 16, 2026
 
 # Introduction
 
-The purpose of this lab was to learn about making a program, or an "app" for mobile devices. More specifically, we were tasked with creating an app to serve as a remote control for our SparkFun Robot car. This lab enabled us to learn about developing a program that will control the robot via serial communications. This app method allows the same functions for the robot to be performed, however it is much easier for the user to understand and control.
-
-
-
-
+The purpose of this lab was to learn about making a program, or "app", for mobile devices. More specifically, we were tasked with creating an app to serve as a remote control for our SparkFun Robot car. This lab enabled us to learn about developing a program that will control the robot via serial communications. This app method allows the same functions for the robot to be performed, however it is much easier for the user to understand and control. 
 
 # Materials
 
