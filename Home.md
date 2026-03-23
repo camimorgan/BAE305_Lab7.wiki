@@ -87,7 +87,7 @@ Task: Control Robot Wirelessly Using Bluetooth
 
 <img width="538" height="829" alt="image" src="https://github.com/user-attachments/assets/7abf0ba3-d286-47dd-b06f-a9534f10239e" />
 
-_Figure : Block Code to Control Robot with Bluetooth_
+_Figure 3: Block Code to Control Robot with Bluetooth_
 
 
 **Code 1**
