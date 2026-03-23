@@ -8,15 +8,34 @@ Submitted March 16, 2026
 
 # Introduction
 
+The purpose of this lab was to learn about making a program, or an "app" for mobile devices. More specifically, we were tasked with creating an app to serve as a remote control for our SparkFun Robot car, which we made during a previous lab. 
+
 # Materials
 
-• 
+• A Computer running Arduino IDE, and Chrome Browser.
+• A smartphone running an Android OS with the MIT AI2 Companion app installed.
+• SparkFun Inventor’s kit
+  o RedBoard
+  o Ultrasonic sensor
+  o Two motors
+  o Motor Driver
+  o Battery pack
+• A cable/adaptor to connect the smartphone to the RedBoard.
+• An HC-05 Bluetooth UART Module
 
 # Methods
 
 Task: Assemble and Test Robot
 
+Assembly: 
+
+Tests: 
+
 Task: Develop App for Robot
+
+Assembly: 
+
+Tests: 
 
 Task: Control Robot Wirelessly Using Bluetooth
 
