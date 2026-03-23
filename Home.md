@@ -50,13 +50,13 @@ Task: Develop App for Robot
 
 Assembly: After logging into the App Inventor web-based tool, we created a new project and began to build our app. We made sure to initialize the serial communications and display any communication received from the Arduino. We referred to the provided App Inventor block sequence from the lab manual (Lab 7 Figure 1) as we created our app.
 
-Tests: We tested our app with Dr. Jarro to make sure the app correctly carried out the desired functions of the robot car. We were able to successfully move a dial to change the car's speed, and press a button corresponding with the function of the car: right, left, forward, backward, and stop.
+Tests: We tested our app with Dr. Jarro to make sure it correctly performed the desired functions of the robot car. We were able to successfully move a dial to change the car's speed and press a button corresponding with each function of the car: forward, backward, right, left, and stop.
 
 Task: Control Robot Wirelessly Using Bluetooth
 
-Assembly: 
+Assembly: We added the Bluetooth component to our previous circuit, referring to the schematic in the lab manual (Lab 7 Figure 2). We included a 1kΩ-2kΩ voltage divider.
 
-Tests: 
+Tests: We included the lines of code provided in the lab manual (Lab 7 Figure 3, Figure 4, and Figure 5). We also modified the brackets for the if statement "if(SerialAvailable()>0)" so that our direction conditionals still run even if there is no serial communications. After saving our previous app, we then created a new copy to edit to then add the object BluetoothClient, allowing us to send data via Bluetooth. We next added a List picker to select the desired device to connect via Bluetooth. We then added the lines of code provided in the lab manual (Lab 7 Figure 6), and referred to the figure at the end of the lab manual (Lab 7 Figure 7) to add to our App Blocks section to enable Bluetooth control. We then needed to confirm with Dr. Jarro that the Bluetooth enabling aspect of our code functioned properly, but this was something we were unable to do in the allotted lab period time.
 
 # Results
 
@@ -68,14 +68,14 @@ Task: Develop App for Robot
 
 <img width="665" height="765" alt="image" src="https://github.com/user-attachments/assets/2c1dd91c-8fce-413a-a001-0ede8488deaa" />
 
-_Figure : App Interface_
+_Figure 1: App Interface_
 
 <img width="633" height="853" alt="image" src="https://github.com/user-attachments/assets/ebc9fa93-23fd-4d2c-af64-31a9978545ec" />
 
 
 <img width="507" height="858" alt="image" src="https://github.com/user-attachments/assets/3867818d-2438-4b81-b2bd-d848bfcec062" />
 
-_Figure : Block Code to Control Robot_
+_Figure 2: Block Code to Control Robot_
 
 On the interface we added buttons to start running the code, directions that the robot can move, and one that will stop the robot. We also added a slider that controls the speed with which the robot can move. For our block code we first connected our blocks to the rest of our system, allowing them to control the serial communications. Then we used "when do" blocks, similar to "if then" statements in a regular code, to control what happens when you move the slider and press each button. One thing that is important to note is that in our code in Arduino IDE when it asks for the user to input the letter for direction and number for speed, there is a space between the letter and number. Therefore, this is why you see the blank space
 " " within the "when do" blocks. After setting all of this up, we were able to test our app on an Android phone and were able to control the robot successfully. 
